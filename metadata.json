@@ -1,0 +1,6 @@
+{
+  "name": "Beanlog",
+  "description": "A calm DailyBean-inspired personal daily journal and mood log with custom themes, streaks, activity tags, and local browser backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
