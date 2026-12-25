@@ -1,6 +1,5 @@
 {
-  "name": "Beanlog",
-  "description": "A calm DailyBean-inspired personal daily journal and mood log with custom themes, streaks, activity tags, and local browser backup.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "CrazyLog",
+  "description": "A personal digital diary for recording everyday experiences, thoughts, moods, and memorable moments with customizable themes and activity tags.",
+  "requestFramePermissions": []
 }
