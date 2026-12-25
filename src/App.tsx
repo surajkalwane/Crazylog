@@ -467,6 +467,17 @@ export default function App() {
           onLogToday={() => setComposerDateKey(todayKey)}
         />
 
+        <div className="mx-auto w-full max-w-6xl px-4 pt-4 sm:px-6 lg:px-8">
+          <div
+            role="note"
+            className="rounded-2xl border border-black/10 bg-black/[0.025] px-4 py-3 text-[13px] leading-5 text-[#606060] dark:border-white/10 dark:bg-white/[0.035] dark:text-[#A1A1AA]"
+          >
+            <span className="font-semibold text-[#252525] dark:text-[#F2F2F2]">Example entries:</span>{' '}
+            On a fresh browser, Crazylog loads sample journal records so you can preview the calendar and insights.
+            They are not personal activity. Entries you add are stored only in this browser.
+          </div>
+        </div>
+
         <main className="mx-auto w-full max-w-6xl flex-1 px-4 sm:px-6 lg:px-8 py-5 sm:py-6 pb-24 md:pb-8">
           <div key={activeTab} className="animate-view-enter">
             {activeTab === 'calendar' && (
