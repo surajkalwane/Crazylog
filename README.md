@@ -16,6 +16,10 @@ CrazyLog is a personal digital diary for capturing everyday experiences, thought
 - Export backups as JSON and journal content as Markdown; import JSON backups.
 - Installable Progressive Web App with browser-local data storage.
 
+## Sample data
+
+On a fresh browser, the demo loads example journal entries so the calendar and insights can be previewed. These are sample records, not personal activity. Journal entries are stored locally in the browser.
+
 ## Tech stack
 
 - React 19 and TypeScript
