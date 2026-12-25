@@ -1,6 +1,6 @@
 # CrazyLog — Personal Digital Diary
 
-[**Open the live app**](https://crazylog.ai.studio) · [Source code](https://github.com/surajkalwane/Crazylog)
+[**Live Demo**](https://crazylog.ai.studio) · [Source code](https://github.com/surajkalwane/Crazylog)
 
 CrazyLog is a personal digital diary for capturing everyday experiences, thoughts, moods, and memorable moments. It combines date-based journaling with mood and activity context, calendar and timeline views, and personal review tools.
 
