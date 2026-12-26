@@ -1,7 +1,6 @@
 import { useState } from 'react';
-import { ChevronLeft, ChevronRight, Droplets, Moon, Plus, Star, Zap } from 'lucide-react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { MOOD_MAP, MOODS } from '../constants/journalData';
-import { useMoodPack } from '../context/MoodPackContext';
 import type { ActivityTag, InsightsMode, JournalEntry, StreakStats } from '../types/journal';
 import {
   buildRecentDays,
@@ -10,7 +9,6 @@ import {
   computeMoodDistribution,
   computeYearRecap,
   countWords,
-  formatFullDate,
   formatShortDate,
   getAvailableYears,
 } from '../utils/journalLogic';
